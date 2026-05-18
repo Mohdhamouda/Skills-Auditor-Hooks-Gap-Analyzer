@@ -1,0 +1,15 @@
+﻿# Python bytecode
+__pycache__/
+*.pyc
+
+# Generated reports (contain personal paths and info)
+output/
+
+# Working / temp directories
+temp_target_repo/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

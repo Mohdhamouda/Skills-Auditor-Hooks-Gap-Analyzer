@@ -1,0 +1,13 @@
+{
+  "emit_pdf": true,
+  "_doc": [
+    "Toolkit-wide configuration.",
+    "",
+    "emit_pdf: when true, every audit/hook-analysis run also writes a .pdf next",
+    "to the .md report. Default false to keep runs fast and predictable.",
+    "Override per-run with --pdf or --no-pdf on either CLI.",
+    "",
+    "PDF emission requires: pip install markdown playwright && playwright install chromium",
+    "If those aren't installed, the run still succeeds and only skips the PDF."
+  ]
+}
